@@ -1,0 +1,7 @@
+/.deps/
+/build*/
+/sdkconfig
+/sdkconfig.old
+__pycache__/
+.vscode/
+/*.log
